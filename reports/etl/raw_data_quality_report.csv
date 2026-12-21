@@ -3,7 +3,7 @@ customers,Exact duplicate customer rows,HIGH,20,FAIL
 customers,Duplicate customer IDs,HIGH,20,FAIL
 customers,Missing customer ID,HIGH,0,PASS
 customers,Missing customer name,MEDIUM,10,FAIL
-customers,Invalid or missing email,MEDIUM,15,FAIL
+customers,Invalid populated email,MEDIUM,15,FAIL
 customers,Non-standard City formatting,MEDIUM,10,FAIL
 customers,Non-standard State formatting,MEDIUM,10,FAIL
 customers,Invalid registration date,HIGH,0,PASS

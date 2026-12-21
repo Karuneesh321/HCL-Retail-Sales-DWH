@@ -614,3 +614,93 @@ def test_sales_missing_column(
         clean_sales(
             raw, customers, products, stores
         )
+
+
+# ============================================================
+# PR REVIEW: NULLABLE EMAIL PROFILING REGRESSION TESTS
+# ============================================================
+
+@pytest.mark.parametrize(
+    "email, expected_violations",
+    [
+        ("customer@example.com", 0),
+        (None, 0),
+        (pd.NA, 0),
+        ("", 0),
+        ("   ", 0),
+        (" customer@example.com ", 0),
+        ("invalid-email", 1),
+        ("customer@example", 1),
+    ],
+    ids=[
+        "valid_email",
+        "none_email",
+        "pandas_missing_email",
+        "empty_email",
+        "whitespace_email",
+        "trimmed_valid_email",
+        "malformed_email",
+        "missing_domain_extension",
+    ],
+)
+def test_nullable_email_profiling(
+    customers,
+    products,
+    stores,
+    sales,
+    email,
+    expected_violations,
+):
+    from explore_data import validate_business_rules
+
+    customers["Email"] = pd.Series(
+        [email],
+        dtype="string",
+    )
+
+    datasets = {
+        "customers": customers,
+        "products": products,
+        "stores": stores,
+        "sales": sales,
+    }
+
+    results, issues = validate_business_rules(datasets)
+
+    email_result = results.loc[
+        (results["dataset"] == "customers")
+        & (
+            results["validation_rule"]
+            == "Invalid populated email"
+        )
+    ]
+
+    assert len(email_result) == 1
+
+    assert (
+        email_result.iloc[0]["affected_rows"]
+        == expected_violations
+    )
+
+    expected_status = (
+        "FAIL" if expected_violations else "PASS"
+    )
+
+    assert (
+        email_result.iloc[0]["status"]
+        == expected_status
+    )
+
+    email_issues = issues.loc[
+        (issues["dataset"] == "customers")
+        & (
+            issues["validation_rule"]
+            == "Invalid populated email"
+        )
+    ]
+
+    assert len(email_issues) == expected_violations
+
+    if expected_violations:
+        assert email_issues.iloc[0]["row_index"] == 0
+        assert email_issues.iloc[0]["csv_line_number"] == 2

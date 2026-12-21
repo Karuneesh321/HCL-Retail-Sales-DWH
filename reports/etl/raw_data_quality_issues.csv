@@ -49,21 +49,21 @@ customers,819,821,Missing customer name,MEDIUM
 customers,837,839,Missing customer name,MEDIUM
 customers,964,966,Missing customer name,MEDIUM
 customers,973,975,Missing customer name,MEDIUM
-customers,17,19,Invalid or missing email,MEDIUM
-customers,49,51,Invalid or missing email,MEDIUM
-customers,97,99,Invalid or missing email,MEDIUM
-customers,100,102,Invalid or missing email,MEDIUM
-customers,162,164,Invalid or missing email,MEDIUM
-customers,216,218,Invalid or missing email,MEDIUM
-customers,244,246,Invalid or missing email,MEDIUM
-customers,371,373,Invalid or missing email,MEDIUM
-customers,392,394,Invalid or missing email,MEDIUM
-customers,589,591,Invalid or missing email,MEDIUM
-customers,620,622,Invalid or missing email,MEDIUM
-customers,662,664,Invalid or missing email,MEDIUM
-customers,820,822,Invalid or missing email,MEDIUM
-customers,879,881,Invalid or missing email,MEDIUM
-customers,952,954,Invalid or missing email,MEDIUM
+customers,17,19,Invalid populated email,MEDIUM
+customers,49,51,Invalid populated email,MEDIUM
+customers,97,99,Invalid populated email,MEDIUM
+customers,100,102,Invalid populated email,MEDIUM
+customers,162,164,Invalid populated email,MEDIUM
+customers,216,218,Invalid populated email,MEDIUM
+customers,244,246,Invalid populated email,MEDIUM
+customers,371,373,Invalid populated email,MEDIUM
+customers,392,394,Invalid populated email,MEDIUM
+customers,589,591,Invalid populated email,MEDIUM
+customers,620,622,Invalid populated email,MEDIUM
+customers,662,664,Invalid populated email,MEDIUM
+customers,820,822,Invalid populated email,MEDIUM
+customers,879,881,Invalid populated email,MEDIUM
+customers,952,954,Invalid populated email,MEDIUM
 customers,130,132,Non-standard City formatting,MEDIUM
 customers,137,139,Non-standard City formatting,MEDIUM
 customers,225,227,Non-standard City formatting,MEDIUM

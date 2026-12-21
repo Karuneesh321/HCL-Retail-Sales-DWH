@@ -310,12 +310,26 @@ def validate_business_rules(datasets):
         "MEDIUM",
     )
 
-    emails = customers["Email"].astype("string")
+    # Email is optional, but populated values must be valid.
+    emails = (
+        customers["Email"]
+        .astype("string")
+        .str.strip()
+        .replace("", pd.NA)
+    )
+
+    invalid_email = (
+        emails.notna()
+        & ~emails.str.fullmatch(
+            EMAIL_PATTERN,
+            na=False,
+        )
+    )
 
     check(
         "customers",
-        "Invalid or missing email",
-        ~emails.str.fullmatch(EMAIL_PATTERN, na=False),
+        "Invalid populated email",
+        invalid_email,
         "MEDIUM",
     )
 
