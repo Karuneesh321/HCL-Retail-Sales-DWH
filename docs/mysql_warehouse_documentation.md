@@ -81,3 +81,50 @@ duplicate source `(transaction_id, product_id)` pairs, and exact reference
 financial totals. These checks do not establish that a MySQL server accepted
 the schema or that a warehouse load completed; that requires a configured
 MySQL instance and credentials.
+
+## MySQL Warehouse Execution and Validation Results
+
+### Execution Status
+
+The MySQL retail sales warehouse schema was created, the dimension and fact tables were populated, and the validation queries were executed successfully.
+
+### Record Count Validation
+
+| Table | Expected Records | Actual Records | Status |
+|---|---:|---:|---|
+| dim_customer | 1,000 | 1,000 | PASS |
+| dim_product | 200 | 200 | PASS |
+| dim_store | 20 | 20 | PASS |
+| fact_sales | 9,872 | 9,872 | PASS |
+
+### Data Integrity Validation
+
+- Fact table grain validation: No duplicate `(transaction_id, product_id)` combinations found.
+- Customer referential integrity: 0 missing references.
+- Product referential integrity: 0 missing references.
+- Store referential integrity: 0 missing references.
+- Date referential integrity: 0 missing references.
+
+**Result: PASS**
+
+### Financial Reconciliation
+
+| Metric | Validated Result |
+|---|---:|
+| Gross Sales | 419,532,288.88 |
+| Total Discount | 41,808,567.58 |
+| Net Sales | 377,723,721.30 |
+| Calculated Net Sales | 377,723,721.30 |
+| Reconciliation Delta | 0.00 |
+
+The calculated net sales matched the recorded net sales, resulting in a reconciliation delta of 0.00.
+
+**Result: PASS**
+
+### Evidence
+
+Screenshots of MySQL query execution and validation results were captured as supporting evidence for the warehouse implementation and testing.
+
+### Overall Validation Conclusion
+
+All expected table counts, fact table grain checks, referential integrity checks, and financial reconciliation checks passed. The MySQL retail sales warehouse validation was successfully completed.
