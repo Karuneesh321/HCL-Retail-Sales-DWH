@@ -14,6 +14,7 @@ import logging
 import subprocess
 import sys
 import time
+from uuid import uuid4
 
 from datetime import datetime, timezone
 from pathlib import Path
@@ -326,6 +327,40 @@ def verify_financial_totals():
 # 6. MAIN PIPELINE
 # ============================================================
 
+RECONCILIATION_REPORTS = [
+    "etl_record_reconciliation.csv",
+    "etl_financial_reconciliation.csv",
+]
+
+PIPELINE_REPORTS = [
+    *RECONCILIATION_REPORTS,
+    "etl_stage_execution_report.csv",
+    "etl_execution_summary.csv",
+]
+
+
+def invalidate_reports(report_names):
+    """Remove outdated pipeline-generated reports."""
+
+    for name in report_names:
+        report_path = REPORT_DIR / name
+        report_path.unlink(missing_ok=True)
+
+
+def write_execution_summary(summary):
+    """Publish the execution summary using atomic replacement."""
+
+    target = REPORT_DIR / "etl_execution_summary.csv"
+    temporary = REPORT_DIR / "etl_execution_summary.tmp"
+
+    pd.DataFrame([summary]).to_csv(
+        temporary,
+        index=False,
+    )
+
+    temporary.replace(target)
+
+
 def main():
 
     pipeline_start = time.perf_counter()
@@ -334,7 +369,11 @@ def main():
         timezone.utc
     ).isoformat()
 
+    run_id = str(uuid4())
+
     stage_results = []
+
+    failed_stage = "Initialization"
 
     pipeline_status = "FAIL"
 
@@ -346,9 +385,29 @@ def main():
         logger.info("RETAIL SALES ETL PIPELINE")
         logger.info("=" * 65)
 
+        invalidate_reports(PIPELINE_REPORTS)
+
+        write_execution_summary({
+            "run_id": run_id,
+            "started_at_utc": started_at,
+            "completed_at_utc": "",
+            "total_stages": len(PIPELINE_STAGES),
+            "executed_stages": 0,
+            "passed_stages": 0,
+            "failed_stages": 0,
+            "duration_seconds": 0,
+            "pipeline_status": "RUNNING",
+            "failed_stage": "",
+            "error_message": "",
+        })
+
+        failed_stage = "Input Verification"
+
         verify_inputs()
 
         for stage_name, script_name in PIPELINE_STAGES:
+
+            failed_stage = stage_name
 
             result = execute_stage(
                 stage_name,
@@ -363,11 +422,17 @@ def main():
                     f"Pipeline stage failed: {stage_name}"
                 )
 
+        failed_stage = "Record Reconciliation"
+
         reconciliation = verify_outputs()
+
+        failed_stage = "Financial Reconciliation"
 
         financial = verify_financial_totals()
 
         pipeline_status = "PASS"
+
+        failed_stage = ""
 
         print("\n" + "=" * 65)
         print("FINAL ETL RECORD RECONCILIATION")
@@ -410,9 +475,19 @@ def main():
 
     except Exception as exc:
 
+        pipeline_status = "FAIL"
+
         error_message = str(exc)
 
         logger.exception("ETL pipeline failed")
+
+        try:
+            invalidate_reports(RECONCILIATION_REPORTS)
+        except OSError as cleanup_error:
+            error_message += (
+                f"; Report cleanup failed: {cleanup_error}"
+            )
+            logger.exception("Report cleanup failed")
 
     finally:
 
@@ -438,6 +513,7 @@ def main():
         )
 
         execution_summary = {
+            "run_id": run_id,
             "started_at_utc": started_at,
             "completed_at_utc": datetime.now(
                 timezone.utc
@@ -454,15 +530,11 @@ def main():
             ),
             "duration_seconds": total_duration,
             "pipeline_status": pipeline_status,
+            "failed_stage": failed_stage,
             "error_message": error_message,
         }
 
-        pd.DataFrame(
-            [execution_summary]
-        ).to_csv(
-            REPORT_DIR / "etl_execution_summary.csv",
-            index=False,
-        )
+        write_execution_summary(execution_summary)
 
         print("\n" + "=" * 65)
         print("ETL PIPELINE EXECUTION SUMMARY")

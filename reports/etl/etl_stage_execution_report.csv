@@ -1,6 +1,6 @@
 stage,script,status,duration_seconds,return_code
-Data Profiling,explore_data.py,PASS,0.2422,0
-Customer Cleaning,clean_customers.py,PASS,0.2114,0
-Product Cleaning,clean_products.py,PASS,0.2143,0
-Store Cleaning,clean_stores.py,PASS,0.2048,0
-Sales Cleaning,clean_sales.py,PASS,0.2648,0
+Data Profiling,explore_data.py,PASS,0.2402,0
+Customer Cleaning,clean_customers.py,PASS,0.2567,0
+Product Cleaning,clean_products.py,PASS,0.2357,0
+Store Cleaning,clean_stores.py,PASS,0.2108,0
+Sales Cleaning,clean_sales.py,PASS,0.2764,0

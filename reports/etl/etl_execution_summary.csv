@@ -1,2 +1,2 @@
-started_at_utc,completed_at_utc,total_stages,executed_stages,passed_stages,failed_stages,duration_seconds,pipeline_status,error_message
-2026-12-21T06:33:06.332746+00:00,2026-12-21T06:33:07.487564+00:00,5,5,5,0,1.1545,PASS,
+run_id,started_at_utc,completed_at_utc,total_stages,executed_stages,passed_stages,failed_stages,duration_seconds,pipeline_status,failed_stage,error_message
+c6270d39-cbd9-40f2-9751-ab98f17b4124,2026-12-21T07:51:43.308596+00:00,2026-12-21T07:51:44.546997+00:00,5,5,5,0,1.2381,PASS,,
