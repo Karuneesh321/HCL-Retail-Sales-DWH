@@ -704,3 +704,232 @@ def test_nullable_email_profiling(
     if expected_violations:
         assert email_issues.iloc[0]["row_index"] == 0
         assert email_issues.iloc[0]["csv_line_number"] == 2
+# ============================================================
+# PR REVIEW: CONFLICTING BUSINESS KEY REGRESSION TESTS
+# ============================================================
+
+@pytest.mark.parametrize(
+    "entity",
+    ["product", "store"],
+)
+@pytest.mark.parametrize(
+    "scenario",
+    [
+        "exact_duplicate",
+        "conflicting_attributes",
+        "reversed_order",
+        "whitespace_id",
+        "invalid_attribute",
+        "foreign_key_rejection",
+    ],
+)
+def test_master_business_key_handling(
+    customers,
+    products,
+    stores,
+    sales,
+    entity,
+    scenario,
+):
+
+    if entity == "product":
+        original = products.copy()
+        cleaner = clean_products
+        key = "product_id"
+        attribute = "product_name"
+    else:
+        original = stores.copy()
+        cleaner = clean_stores
+        key = "store_id"
+        attribute = "store_name"
+
+    conflicting = original.copy()
+
+    if scenario != "exact_duplicate":
+        conflicting.loc[0, attribute] = "Conflicting Name"
+
+    if scenario == "whitespace_id":
+        conflicting.loc[0, key] = (
+            " " + conflicting.loc[0, key] + " "
+        )
+
+    if scenario == "invalid_attribute":
+        if entity == "product":
+            conflicting.loc[0, "unit_price"] = -100
+        else:
+            conflicting.loc[0, "city"] = None
+
+    raw = pd.concat(
+        [original, conflicting],
+        ignore_index=True,
+    )
+
+    if scenario == "reversed_order":
+        raw = raw.iloc[::-1].reset_index(drop=True)
+
+    clean, audit, rejected, summary = cleaner(raw)
+
+    if scenario == "exact_duplicate":
+
+        assert len(clean) == 1
+        assert len(rejected) == 0
+        assert summary["removed_exact_duplicates"] == 1
+        assert summary["conflicting_id_records"] == 0
+
+    else:
+
+        assert len(clean) == 0
+        assert len(rejected) == 2
+        assert summary["conflicting_id_records"] == 2
+
+        assert rejected["rejection_reason"].str.contains(
+            "Conflicting"
+        ).all()
+
+        assert (
+            audit["action"]
+            == f"REJECT_CONFLICTING_{entity.upper()}_ID"
+        ).sum() == 2
+
+    assert len(raw) == (
+        len(clean)
+        + len(rejected)
+        + summary["removed_exact_duplicates"]
+    )
+
+    if scenario == "foreign_key_rejection":
+
+        if entity == "product":
+            products = clean
+        else:
+            stores = clean
+
+        clean_sales_df, sales_audit, sales_rejected, rules, sales_summary = (
+            clean_sales(
+                sales,
+                customers,
+                products,
+                stores,
+            )
+        )
+
+        assert len(clean_sales_df) == 0
+        assert len(sales_rejected) == 1# ============================================================
+# PR REVIEW: TRANSACTION HEADER CONSISTENCY TESTS
+# ============================================================
+
+@pytest.mark.parametrize(
+    "conflicting_field",
+    [
+        None,
+        "customer_id",
+        "store_id",
+        "transaction_date",
+        "payment_mode",
+    ],
+    ids=[
+        "consistent_header",
+        "conflicting_customer",
+        "conflicting_store",
+        "conflicting_date",
+        "conflicting_payment",
+    ],
+)
+def test_transaction_header_consistency(
+    customers,
+    products,
+    stores,
+    sales,
+    conflicting_field,
+):
+
+    second_customer = customers.copy()
+    second_customer.loc[0, "customer_id"] = "CUST00002"
+
+    customers = pd.concat(
+        [customers, second_customer],
+        ignore_index=True,
+    )
+
+    second_product = products.copy()
+    second_product.loc[0, "product_id"] = "PROD0002"
+
+    products = pd.concat(
+        [products, second_product],
+        ignore_index=True,
+    )
+
+    second_store = stores.copy()
+    second_store.loc[0, "store_id"] = "STORE002"
+
+    stores = pd.concat(
+        [stores, second_store],
+        ignore_index=True,
+    )
+
+    first_line = sales.copy()
+
+    second_line = sales.copy()
+    second_line.loc[0, "product_id"] = "PROD0002"
+
+    conflicting_values = {
+        "customer_id": "CUST00002",
+        "store_id": "STORE002",
+        "transaction_date": "2025-01-02",
+        "payment_mode": "Cash",
+    }
+
+    if conflicting_field is not None:
+
+        second_line.loc[0, conflicting_field] = (
+            conflicting_values[conflicting_field]
+        )
+
+    # Independent transaction must remain unaffected.
+    independent_line = sales.copy()
+    independent_line.loc[0, "transaction_id"] = "TXN000002"
+
+    raw = pd.concat(
+        [
+            first_line,
+            second_line,
+            independent_line,
+        ],
+        ignore_index=True,
+    )
+
+    clean, audit, rejected, rules, summary = clean_sales(
+        raw,
+        customers,
+        products,
+        stores,
+    )
+
+    if conflicting_field is None:
+
+        assert len(clean) == 3
+        assert len(rejected) == 0
+
+        assert (
+            clean["transaction_id"] == "TXN000001"
+        ).sum() == 2
+
+    else:
+
+        assert len(clean) == 1
+        assert len(rejected) == 2
+
+        assert (
+            rejected["transaction_id"] == "TXN000001"
+        ).all()
+
+        assert (
+            clean.iloc[0]["transaction_id"]
+            == "TXN000002"
+        )
+
+    assert len(raw) == (
+        len(clean)
+        + len(rejected)
+        + summary["removed_exact_duplicates"]
+    )

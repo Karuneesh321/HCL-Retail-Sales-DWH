@@ -1,2 +1,2 @@
 pipeline_runs,raw_datasets_verified,processed_datasets_verified,file_comparisons_passed,financial_checks_passed,run_1_duration_seconds,run_2_duration_seconds,overall_status
-2,4,4,8,7,1.4079,1.391,PASS
+2,4,4,8,7,3.2516,2.9102,PASS

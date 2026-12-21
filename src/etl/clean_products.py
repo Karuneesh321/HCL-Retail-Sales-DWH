@@ -113,6 +113,30 @@ def clean_products(raw_df):
 
     df = df.loc[~duplicate_mask].copy()
 
+    normalized_ids = df["product_id"].astype("string").str.strip().replace("", pd.NA)
+    duplicate_ids = normalized_ids.notna() & normalized_ids.duplicated(keep=False)
+
+    for index in df.index[duplicate_ids]:
+
+        record = df.loc[index].to_dict()
+
+        record["source_row_index"] = index
+        record["rejection_reason"] = (
+            "Conflicting product business key"
+        )
+
+        rejected_records.append(record)
+
+        record_change(
+            index,
+            "product_id",
+            df.at[index, "product_id"],
+            None,
+            "REJECT_CONFLICTING_PRODUCT_ID",
+        )
+
+    df = df.loc[~duplicate_ids].copy()
+
     # --------------------------------------------------------
     # 4. Normalize text fields
     # --------------------------------------------------------
@@ -322,34 +346,10 @@ def clean_products(raw_df):
     df["unit_price"] = df["unit_price"].round(2)
 
     # --------------------------------------------------------
-    # 9. Resolve duplicate product IDs
+    # 9. Conflicting product ID resolution completed
     # --------------------------------------------------------
 
-    duplicate_ids = df.duplicated(
-        subset=["product_id"],
-        keep="first",
-    )
-
-    for index in df.index[duplicate_ids]:
-
-        record = df.loc[index].to_dict()
-
-        record["source_row_index"] = index
-        record["rejection_reason"] = (
-            "Duplicate product business key"
-        )
-
-        rejected_records.append(record)
-
-        record_change(
-            index,
-            "product_id",
-            df.at[index, "product_id"],
-            None,
-            "REMOVE_DUPLICATE_PRODUCT_ID",
-        )
-
-    df = df.loc[~duplicate_ids].copy()
+    # Conflicting IDs quarantined earlier.
 
     # --------------------------------------------------------
     # 10. Final quality checks
@@ -416,6 +416,7 @@ def clean_products(raw_df):
             duplicate_mask.sum()
         ),
         "rejected_records": len(rejected_df),
+        "conflicting_id_records": int(duplicate_ids.sum()),
         "missing_names_filled": int(
             missing_names.sum()
         ),

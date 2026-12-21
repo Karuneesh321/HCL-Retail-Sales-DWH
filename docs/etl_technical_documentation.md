@@ -471,3 +471,50 @@ All five integrated pipeline stages and 39 automated unit tests passed. The resu
 **Role:** Python ETL and Data Quality Engineer
 
 **Project:** HCL Model Hackathon — Day 01
+## 21. Pull Request Review Improvements
+
+Following the initial pull request review, the ETL implementation was enhanced to improve data quality, reliability and automated testing.
+
+### 21.1 Nullable Customer Email Validation
+
+Customer email is treated as an optional attribute. Missing, empty and whitespace-only values are permitted, while populated email addresses are checked for valid formatting.
+
+### 21.2 ETL Pipeline Failure Handling
+
+- Unique execution identifiers for individual pipeline runs.
+- Explicit RUNNING, PASS and FAIL execution statuses.
+- Identification of the failed pipeline stage.
+- Invalidation of outdated pipeline-level reports.
+- Removal of reconciliation reports following unsuccessful execution.
+- Atomic replacement of the execution summary.
+- Non-zero exit codes for unsuccessful executions.
+
+### 21.3 Conflicting Master Data Business Keys
+
+Exact duplicate records are removed while retaining one representative record. Non-exact product and store records sharing the same normalized business ID are quarantined rather than resolved through arbitrary first-record selection.
+
+Conflict detection is performed before imputation to prevent conflicting records from influencing data corrections. Rejected records are preserved for investigation, and sales referencing unavailable master records are subject to foreign key validation.
+
+### 21.4 Automated Regression Testing
+
+Additional regression tests cover:
+
+- Nullable and malformed customer emails.
+- Missing input datasets.
+- Pipeline stage failures.
+- Running execution status.
+- Financial reconciliation failures.
+- Missing ETL scripts.
+- Conflicting product and store business IDs.
+- Input-order independence.
+- Business ID whitespace normalization.
+- Foreign key rejection.
+- Transaction header consistency.
+
+### 21.5 Operational Limitations
+
+The pipeline assumes sequential, single-instance execution. Pipeline-level reports are invalidated following failure, but processed datasets are not published as a single atomic transaction.
+
+Downstream consumers must verify the latest execution status before consuming processed data.
+
+Conflicting master records require manual investigation or an authoritative source before they can be restored. Transaction header consistency is evaluated on surviving valid sales lines.
