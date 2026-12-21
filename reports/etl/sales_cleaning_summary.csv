@@ -1,0 +1,2 @@
+raw_records,clean_records,removed_exact_duplicates,rejected_records,record_retention_percent,unique_transactions,total_quantity,total_gross_sales,total_discount,total_net_sales,remaining_missing_values,remaining_duplicate_keys,audit_events
+10030,9872,30,128,98.42,3964,54551,419532288.88,41808567.58,377723721.3,0,0,158

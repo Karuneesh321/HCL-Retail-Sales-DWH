@@ -1,0 +1,236 @@
+dataset,row_index,column,original_value,modified_value,issue
+customers,100,Email,customer101@example.com,invalid-email,Invalid email
+customers,589,Email,customer590@example.com,invalid-email,Invalid email
+customers,820,Email,customer821@example.com,invalid-email,Invalid email
+customers,162,Email,customer163@example.com,invalid-email,Invalid email
+customers,662,Email,customer663@example.com,invalid-email,Invalid email
+customers,17,Email,customer18@example.com,invalid-email,Invalid email
+customers,371,Email,customer372@example.com,invalid-email,Invalid email
+customers,49,Email,customer50@example.com,invalid-email,Invalid email
+customers,952,Email,customer953@example.com,invalid-email,Invalid email
+customers,620,Email,customer621@example.com,invalid-email,Invalid email
+customers,97,Email,customer98@example.com,invalid-email,Invalid email
+customers,392,Email,customer393@example.com,invalid-email,Invalid email
+customers,879,Email,customer880@example.com,invalid-email,Invalid email
+customers,216,Email,customer217@example.com,invalid-email,Invalid email
+customers,244,Email,customer245@example.com,invalid-email,Invalid email
+customers,580,customer_name,Customer 00581,,Missing customer name
+customers,692,customer_name,Customer 00693,,Missing customer name
+customers,752,customer_name,Customer 00753,,Missing customer name
+customers,964,customer_name,Customer 00965,,Missing customer name
+customers,155,customer_name,Customer 00156,,Missing customer name
+customers,674,customer_name,Customer 00675,,Missing customer name
+customers,249,customer_name,Customer 00250,,Missing customer name
+customers,837,customer_name,Customer 00838,,Missing customer name
+customers,973,customer_name,Customer 00974,,Missing customer name
+customers,819,customer_name,Customer 00820,,Missing customer name
+customers,400,City,Hyderabad, bengaluru ,Non-standard city
+customers,130,City,Mysuru, bengaluru ,Non-standard city
+customers,325,City,Chennai, bengaluru ,Non-standard city
+customers,596,City,Pune, bengaluru ,Non-standard city
+customers,225,City,Mumbai, bengaluru ,Non-standard city
+customers,137,City,Mumbai, bengaluru ,Non-standard city
+customers,892,City,Ahmedabad, bengaluru ,Non-standard city
+customers,565,City,Hyderabad, bengaluru ,Non-standard city
+customers,438,City,Ahmedabad, bengaluru ,Non-standard city
+customers,369,City,Kochi, bengaluru ,Non-standard city
+customers,501,State,Karnataka,karnataka,Non-standard state
+customers,764,State,Karnataka,karnataka,Non-standard state
+customers,804,State,Maharashtra,karnataka,Non-standard state
+customers,122,State,Karnataka,karnataka,Non-standard state
+customers,113,State,Kerala,karnataka,Non-standard state
+customers,711,State,Kerala,karnataka,Non-standard state
+customers,883,State,Karnataka,karnataka,Non-standard state
+customers,933,State,Karnataka,karnataka,Non-standard state
+customers,622,State,Kerala,karnataka,Non-standard state
+customers,172,State,Karnataka,karnataka,Non-standard state
+products,181,product_name,Lotion - Model 182,,Missing product name
+products,75,product_name,Kettle - Model 076,,Missing product name
+products,146,product_name,Keyboard - Model 147,,Missing product name
+products,190,product_name,Headphones - Model 191,,Missing product name
+products,27,product_name,Face Wash - Model 028,,Missing product name
+products,35,unit_price,12080.09,-100.0,Negative product price
+products,130,unit_price,727.08,-100.0,Negative product price
+products,196,unit_price,2731.35,-100.0,Negative product price
+products,190,unit_price,6108.91,-100.0,Negative product price
+products,197,unit_price,8826.19,-100.0,Negative product price
+sales,3471,quantity,10,-2,Negative quantity
+sales,42,quantity,3,-2,Negative quantity
+sales,435,quantity,1,-2,Negative quantity
+sales,7005,quantity,7,-2,Negative quantity
+sales,2837,quantity,7,-2,Negative quantity
+sales,3915,quantity,6,-2,Negative quantity
+sales,8716,quantity,10,-2,Negative quantity
+sales,1846,quantity,7,-2,Negative quantity
+sales,8394,quantity,6,-2,Negative quantity
+sales,3470,quantity,5,-2,Negative quantity
+sales,2784,quantity,3,-2,Negative quantity
+sales,4395,quantity,10,-2,Negative quantity
+sales,5964,quantity,1,-2,Negative quantity
+sales,1899,quantity,8,-2,Negative quantity
+sales,6790,quantity,2,-2,Negative quantity
+sales,8091,quantity,3,-2,Negative quantity
+sales,9347,quantity,1,-2,Negative quantity
+sales,1462,quantity,8,-2,Negative quantity
+sales,8086,quantity,4,-2,Negative quantity
+sales,7375,quantity,8,-2,Negative quantity
+sales,6553,unit_price,4831.44,0.0,Invalid sales price
+sales,2004,unit_price,8460.74,0.0,Invalid sales price
+sales,9389,unit_price,15769.31,0.0,Invalid sales price
+sales,7155,unit_price,11750.31,0.0,Invalid sales price
+sales,128,unit_price,7242.46,0.0,Invalid sales price
+sales,8051,unit_price,5283.71,0.0,Invalid sales price
+sales,1398,unit_price,4061.09,0.0,Invalid sales price
+sales,1554,unit_price,1291.01,0.0,Invalid sales price
+sales,7738,unit_price,10648.94,0.0,Invalid sales price
+sales,2304,unit_price,13007.71,0.0,Invalid sales price
+sales,2446,unit_price,11504.27,0.0,Invalid sales price
+sales,3885,unit_price,13945.68,0.0,Invalid sales price
+sales,3742,unit_price,15138.61,0.0,Invalid sales price
+sales,5345,unit_price,7046.3,0.0,Invalid sales price
+sales,9256,unit_price,14198.69,0.0,Invalid sales price
+sales,2013,unit_price,14918.41,0.0,Invalid sales price
+sales,4078,unit_price,14800.19,0.0,Invalid sales price
+sales,3433,unit_price,13209.68,0.0,Invalid sales price
+sales,5920,unit_price,3001.41,0.0,Invalid sales price
+sales,3379,unit_price,11124.46,0.0,Invalid sales price
+sales,1348,discount,0.0,-50.0,Negative discount
+sales,6116,discount,0.0,-50.0,Negative discount
+sales,4050,discount,15398.68,-50.0,Negative discount
+sales,5770,discount,1975.51,-50.0,Negative discount
+sales,7074,discount,3243.04,-50.0,Negative discount
+sales,2745,discount,1737.86,-50.0,Negative discount
+sales,8903,discount,5807.73,-50.0,Negative discount
+sales,7543,discount,10637.66,-50.0,Negative discount
+sales,2249,discount,14038.57,-50.0,Negative discount
+sales,5097,discount,5139.34,-50.0,Negative discount
+sales,5800,discount,7325.81,9999999.0,Excessive discount
+sales,360,discount,0.0,9999999.0,Excessive discount
+sales,4467,discount,75.41,9999999.0,Excessive discount
+sales,459,discount,982.73,9999999.0,Excessive discount
+sales,9412,discount,0.0,9999999.0,Excessive discount
+sales,4156,discount,0.0,9999999.0,Excessive discount
+sales,1696,discount,2634.28,9999999.0,Excessive discount
+sales,4365,discount,543.19,9999999.0,Excessive discount
+sales,7312,discount,989.53,9999999.0,Excessive discount
+sales,8133,discount,0.0,9999999.0,Excessive discount
+sales,1475,customer_id,CUST00005,CUST99999,Unknown customer ID
+sales,7030,customer_id,CUST00262,CUST99999,Unknown customer ID
+sales,9021,customer_id,CUST00553,CUST99999,Unknown customer ID
+sales,2716,customer_id,CUST00538,CUST99999,Unknown customer ID
+sales,8713,customer_id,CUST00532,CUST99999,Unknown customer ID
+sales,9992,customer_id,CUST00154,CUST99999,Unknown customer ID
+sales,8818,customer_id,CUST00865,CUST99999,Unknown customer ID
+sales,2837,customer_id,CUST00363,CUST99999,Unknown customer ID
+sales,1270,customer_id,CUST00590,CUST99999,Unknown customer ID
+sales,8784,customer_id,CUST00089,CUST99999,Unknown customer ID
+sales,2106,customer_id,CUST00693,CUST99999,Unknown customer ID
+sales,4755,customer_id,CUST00006,CUST99999,Unknown customer ID
+sales,4676,customer_id,CUST00654,CUST99999,Unknown customer ID
+sales,6326,customer_id,CUST00363,CUST99999,Unknown customer ID
+sales,8968,customer_id,CUST00837,CUST99999,Unknown customer ID
+sales,2638,product_id,PROD0102,PROD9999,Unknown product ID
+sales,1585,product_id,PROD0041,PROD9999,Unknown product ID
+sales,6556,product_id,PROD0023,PROD9999,Unknown product ID
+sales,3188,product_id,PROD0027,PROD9999,Unknown product ID
+sales,6150,product_id,PROD0003,PROD9999,Unknown product ID
+sales,2132,product_id,PROD0028,PROD9999,Unknown product ID
+sales,9795,product_id,PROD0015,PROD9999,Unknown product ID
+sales,7998,product_id,PROD0102,PROD9999,Unknown product ID
+sales,64,product_id,PROD0072,PROD9999,Unknown product ID
+sales,3472,product_id,PROD0148,PROD9999,Unknown product ID
+sales,8571,product_id,PROD0088,PROD9999,Unknown product ID
+sales,7067,product_id,PROD0114,PROD9999,Unknown product ID
+sales,4666,product_id,PROD0129,PROD9999,Unknown product ID
+sales,7195,product_id,PROD0185,PROD9999,Unknown product ID
+sales,3779,product_id,PROD0013,PROD9999,Unknown product ID
+sales,2318,store_id,STORE007,STORE999,Unknown store ID
+sales,2660,store_id,STORE020,STORE999,Unknown store ID
+sales,3566,store_id,STORE015,STORE999,Unknown store ID
+sales,2278,store_id,STORE012,STORE999,Unknown store ID
+sales,2263,store_id,STORE006,STORE999,Unknown store ID
+sales,4132,store_id,STORE008,STORE999,Unknown store ID
+sales,2600,store_id,STORE014,STORE999,Unknown store ID
+sales,7090,store_id,STORE017,STORE999,Unknown store ID
+sales,3276,store_id,STORE011,STORE999,Unknown store ID
+sales,7421,store_id,STORE012,STORE999,Unknown store ID
+sales,9112,transaction_date,2025-09-15,,Missing transaction date
+sales,3519,transaction_date,2025-06-29,,Missing transaction date
+sales,6434,transaction_date,2025-02-07,,Missing transaction date
+sales,8395,transaction_date,2025-01-22,,Missing transaction date
+sales,1287,transaction_date,2025-04-04,,Missing transaction date
+sales,2597,transaction_date,2025-02-15,,Missing transaction date
+sales,5577,transaction_date,2025-04-12,,Missing transaction date
+sales,4118,transaction_date,2025-09-07,,Missing transaction date
+sales,1704,transaction_date,2025-07-23,,Missing transaction date
+sales,4810,transaction_date,2025-08-16,,Missing transaction date
+sales,5609,transaction_id,TXN002257,,Missing transaction ID
+sales,2234,transaction_id,TXN000914,,Missing transaction ID
+sales,8543,transaction_id,TXN003392,,Missing transaction ID
+sales,7948,transaction_id,TXN003168,,Missing transaction ID
+sales,8871,transaction_id,TXN003518,,Missing transaction ID
+sales,4589,transaction_id,TXN001879,,Missing transaction ID
+sales,7812,transaction_id,TXN003112,,Missing transaction ID
+sales,5688,transaction_id,TXN002288,,Missing transaction ID
+sales,121,transaction_id,TXN000047,,Missing transaction ID
+sales,4546,transaction_id,TXN001859,,Missing transaction ID
+sales,4229,payment_mode,Credit Card,,Missing payment mode
+sales,7628,payment_mode,Cash,,Missing payment mode
+sales,4637,payment_mode,UPI,,Missing payment mode
+sales,1479,payment_mode,UPI,,Missing payment mode
+sales,7254,payment_mode,UPI,,Missing payment mode
+sales,6951,payment_mode,Debit Card,,Missing payment mode
+sales,5114,payment_mode,UPI,,Missing payment mode
+sales,3519,payment_mode,UPI,,Missing payment mode
+sales,4474,payment_mode,UPI,,Missing payment mode
+sales,4404,payment_mode,UPI,,Missing payment mode
+customers,1000,ALL,79,Duplicate row,Exact duplicate
+customers,1001,ALL,3,Duplicate row,Exact duplicate
+customers,1002,ALL,352,Duplicate row,Exact duplicate
+customers,1003,ALL,469,Duplicate row,Exact duplicate
+customers,1004,ALL,600,Duplicate row,Exact duplicate
+customers,1005,ALL,306,Duplicate row,Exact duplicate
+customers,1006,ALL,683,Duplicate row,Exact duplicate
+customers,1007,ALL,749,Duplicate row,Exact duplicate
+customers,1008,ALL,34,Duplicate row,Exact duplicate
+customers,1009,ALL,395,Duplicate row,Exact duplicate
+customers,1010,ALL,707,Duplicate row,Exact duplicate
+customers,1011,ALL,329,Duplicate row,Exact duplicate
+customers,1012,ALL,186,Duplicate row,Exact duplicate
+customers,1013,ALL,773,Duplicate row,Exact duplicate
+customers,1014,ALL,358,Duplicate row,Exact duplicate
+customers,1015,ALL,222,Duplicate row,Exact duplicate
+customers,1016,ALL,180,Duplicate row,Exact duplicate
+customers,1017,ALL,592,Duplicate row,Exact duplicate
+customers,1018,ALL,252,Duplicate row,Exact duplicate
+customers,1019,ALL,647,Duplicate row,Exact duplicate
+sales,10000,ALL,2100,Duplicate row,Exact duplicate
+sales,10001,ALL,4392,Duplicate row,Exact duplicate
+sales,10002,ALL,4897,Duplicate row,Exact duplicate
+sales,10003,ALL,4401,Duplicate row,Exact duplicate
+sales,10004,ALL,8808,Duplicate row,Exact duplicate
+sales,10005,ALL,3800,Duplicate row,Exact duplicate
+sales,10006,ALL,4550,Duplicate row,Exact duplicate
+sales,10007,ALL,6131,Duplicate row,Exact duplicate
+sales,10008,ALL,1944,Duplicate row,Exact duplicate
+sales,10009,ALL,9449,Duplicate row,Exact duplicate
+sales,10010,ALL,9621,Duplicate row,Exact duplicate
+sales,10011,ALL,6046,Duplicate row,Exact duplicate
+sales,10012,ALL,5230,Duplicate row,Exact duplicate
+sales,10013,ALL,84,Duplicate row,Exact duplicate
+sales,10014,ALL,9013,Duplicate row,Exact duplicate
+sales,10015,ALL,9890,Duplicate row,Exact duplicate
+sales,10016,ALL,7365,Duplicate row,Exact duplicate
+sales,10017,ALL,7910,Duplicate row,Exact duplicate
+sales,10018,ALL,5212,Duplicate row,Exact duplicate
+sales,10019,ALL,4322,Duplicate row,Exact duplicate
+sales,10020,ALL,8095,Duplicate row,Exact duplicate
+sales,10021,ALL,2232,Duplicate row,Exact duplicate
+sales,10022,ALL,8908,Duplicate row,Exact duplicate
+sales,10023,ALL,1980,Duplicate row,Exact duplicate
+sales,10024,ALL,5279,Duplicate row,Exact duplicate
+sales,10025,ALL,7380,Duplicate row,Exact duplicate
+sales,10026,ALL,452,Duplicate row,Exact duplicate
+sales,10027,ALL,7011,Duplicate row,Exact duplicate
+sales,10028,ALL,6938,Duplicate row,Exact duplicate
+sales,10029,ALL,2915,Duplicate row,Exact duplicate
