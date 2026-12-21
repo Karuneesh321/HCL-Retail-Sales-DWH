@@ -1,0 +1,5 @@
+dataset,raw_records,clean_records,duplicates_removed,rejected_records,retention_percent,status
+customers,1020,1000,20,0,98.04,PASS
+products,200,200,0,0,100.0,PASS
+stores,20,20,0,0,100.0,PASS
+sales,10030,9872,30,128,98.42,PASS

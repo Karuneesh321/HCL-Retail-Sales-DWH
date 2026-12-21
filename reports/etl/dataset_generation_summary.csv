@@ -1,0 +1,5 @@
+dataset,rows,columns,missing_values,duplicate_rows,source,random_seed
+customers,1020,6,10,20,Synthetic,42
+products,200,5,5,0,Synthetic,42
+stores,20,5,0,0,Synthetic,42
+sales,10030,9,30,30,Synthetic,42

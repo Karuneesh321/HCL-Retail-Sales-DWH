@@ -1,0 +1,2 @@
+raw_records,clean_records,removed_exact_duplicates,rejected_records,conflicting_id_records,missing_names_filled,missing_suppliers_filled,invalid_prices_detected,prices_imputed,remaining_invalid_prices,audit_events
+200,200,0,0,0,5,0,5,5,0,10

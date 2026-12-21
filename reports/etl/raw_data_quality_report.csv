@@ -1,0 +1,34 @@
+dataset,validation_rule,severity,affected_rows,status
+customers,Exact duplicate customer rows,HIGH,20,FAIL
+customers,Duplicate customer IDs,HIGH,20,FAIL
+customers,Missing customer ID,HIGH,0,PASS
+customers,Missing customer name,MEDIUM,10,FAIL
+customers,Invalid populated email,MEDIUM,15,FAIL
+customers,Non-standard City formatting,MEDIUM,10,FAIL
+customers,Non-standard State formatting,MEDIUM,10,FAIL
+customers,Invalid registration date,HIGH,0,PASS
+products,Exact duplicate product rows,HIGH,0,PASS
+products,Duplicate product IDs,HIGH,0,PASS
+products,Missing product ID,HIGH,0,PASS
+products,Missing product name,MEDIUM,5,FAIL
+products,Invalid product master price,HIGH,5,FAIL
+products,Invalid product category,HIGH,0,PASS
+stores,Exact duplicate store rows,HIGH,0,PASS
+stores,Duplicate store IDs,HIGH,0,PASS
+stores,Missing store ID,HIGH,0,PASS
+stores,Missing store_name,MEDIUM,0,PASS
+stores,Missing city,MEDIUM,0,PASS
+stores,Missing state,MEDIUM,0,PASS
+stores,Missing store_manager,MEDIUM,0,PASS
+sales,Exact duplicate sales rows,HIGH,30,FAIL
+sales,Duplicate transaction-product business key,HIGH,30,FAIL
+sales,Missing transaction ID,HIGH,10,FAIL
+sales,Invalid quantity,HIGH,20,FAIL
+sales,Invalid transaction unit price,HIGH,20,FAIL
+sales,Missing or negative discount,HIGH,10,FAIL
+sales,Discount exceeds gross sales,HIGH,10,FAIL
+sales,Invalid or missing transaction date,HIGH,10,FAIL
+sales,Invalid or missing payment mode,MEDIUM,10,FAIL
+sales,Missing or unknown customer_id,HIGH,15,FAIL
+sales,Missing or unknown product_id,HIGH,15,FAIL
+sales,Missing or unknown store_id,HIGH,10,FAIL

@@ -1,0 +1,2 @@
+raw_records,clean_records,removed_exact_duplicates,rejected_records,conflicting_id_records,missing_names_filled,missing_managers_filled,location_review_flags,remaining_missing_values,remaining_duplicate_ids,audit_events
+20,20,0,0,0,0,0,0,0,0,0

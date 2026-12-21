@@ -1,0 +1,201 @@
+product_id,product_name,category,unit_price,supplier_name
+PROD0001,T-Shirt - Model 001,Clothing,570.24,Supplier 03
+PROD0002,Jacket - Model 002,Clothing,5464.15,Supplier 19
+PROD0003,Keyboard - Model 003,Electronics,10201.98,Supplier 12
+PROD0004,Cooking Oil - Model 004,Groceries,11458.11,Supplier 19
+PROD0005,Jacket - Model 005,Clothing,6000.61,Supplier 21
+PROD0006,Tea - Model 006,Groceries,14409.77,Supplier 01
+PROD0007,T-Shirt - Model 007,Clothing,7790.29,Supplier 18
+PROD0008,Mouse - Model 008,Electronics,11635.72,Supplier 23
+PROD0009,Iron - Model 009,Home Appliances,14945.66,Supplier 10
+PROD0010,Iron - Model 010,Home Appliances,1883.43,Supplier 03
+PROD0011,Iron - Model 011,Home Appliances,13485.25,Supplier 15
+PROD0012,Mouse - Model 012,Electronics,10034.20,Supplier 23
+PROD0013,Mouse - Model 013,Electronics,13375.41,Supplier 06
+PROD0014,Jacket - Model 014,Clothing,7655.90,Supplier 04
+PROD0015,Jeans - Model 015,Clothing,3589.21,Supplier 16
+PROD0016,Mouse - Model 016,Electronics,8332.62,Supplier 12
+PROD0017,Iron - Model 017,Home Appliances,9198.63,Supplier 03
+PROD0018,Mouse - Model 018,Electronics,6002.49,Supplier 23
+PROD0019,Kettle - Model 019,Home Appliances,11549.01,Supplier 19
+PROD0020,Keyboard - Model 020,Electronics,14587.08,Supplier 21
+PROD0021,Speaker - Model 021,Electronics,7014.21,Supplier 17
+PROD0022,Tea - Model 022,Groceries,13175.50,Supplier 25
+PROD0023,Soap - Model 023,Personal Care,11528.34,Supplier 05
+PROD0024,Mixer - Model 024,Home Appliances,12479.29,Supplier 17
+PROD0025,Jacket - Model 025,Clothing,2511.62,Supplier 11
+PROD0026,Jacket - Model 026,Clothing,14214.87,Supplier 17
+PROD0027,Rice - Model 027,Groceries,3796.55,Supplier 21
+PROD0028,Unknown Product,Personal Care,1921.30,Supplier 10
+PROD0029,Shampoo - Model 029,Personal Care,7563.47,Supplier 06
+PROD0030,Soap - Model 030,Personal Care,2609.45,Supplier 20
+PROD0031,Face Wash - Model 031,Personal Care,12645.82,Supplier 19
+PROD0032,Headphones - Model 032,Electronics,1264.28,Supplier 21
+PROD0033,Face Wash - Model 033,Personal Care,9784.39,Supplier 25
+PROD0034,Lotion - Model 034,Personal Care,9290.72,Supplier 01
+PROD0035,Fan - Model 035,Home Appliances,9646.51,Supplier 10
+PROD0036,Iron - Model 036,Home Appliances,7179.19,Supplier 22
+PROD0037,Fan - Model 037,Home Appliances,6830.48,Supplier 23
+PROD0038,Keyboard - Model 038,Electronics,6622.10,Supplier 16
+PROD0039,Iron - Model 039,Home Appliances,5135.88,Supplier 05
+PROD0040,Coffee - Model 040,Groceries,11026.29,Supplier 12
+PROD0041,Iron - Model 041,Home Appliances,11421.94,Supplier 17
+PROD0042,Shampoo - Model 042,Personal Care,4820.78,Supplier 15
+PROD0043,Mouse - Model 043,Electronics,6771.46,Supplier 05
+PROD0044,Headphones - Model 044,Electronics,4388.67,Supplier 13
+PROD0045,Lotion - Model 045,Personal Care,3761.64,Supplier 06
+PROD0046,Coffee - Model 046,Groceries,2888.02,Supplier 06
+PROD0047,Kettle - Model 047,Home Appliances,7506.46,Supplier 10
+PROD0048,Mixer - Model 048,Home Appliances,1396.23,Supplier 13
+PROD0049,Lotion - Model 049,Personal Care,14501.97,Supplier 07
+PROD0050,Face Wash - Model 050,Personal Care,777.44,Supplier 10
+PROD0051,Kettle - Model 051,Home Appliances,4321.94,Supplier 01
+PROD0052,Speaker - Model 052,Electronics,2052.33,Supplier 09
+PROD0053,Cooking Oil - Model 053,Groceries,5520.76,Supplier 13
+PROD0054,Keyboard - Model 054,Electronics,5469.73,Supplier 10
+PROD0055,Speaker - Model 055,Electronics,7588.62,Supplier 25
+PROD0056,Face Wash - Model 056,Personal Care,12388.40,Supplier 20
+PROD0057,Shampoo - Model 057,Personal Care,1973.52,Supplier 04
+PROD0058,Fan - Model 058,Home Appliances,11933.71,Supplier 11
+PROD0059,Face Wash - Model 059,Personal Care,11336.73,Supplier 07
+PROD0060,Lotion - Model 060,Personal Care,7526.16,Supplier 02
+PROD0061,Keyboard - Model 061,Electronics,10718.20,Supplier 16
+PROD0062,Lotion - Model 062,Personal Care,2276.66,Supplier 17
+PROD0063,Jacket - Model 063,Clothing,13973.96,Supplier 11
+PROD0064,T-Shirt - Model 064,Clothing,14859.71,Supplier 24
+PROD0065,Coffee - Model 065,Groceries,7634.36,Supplier 17
+PROD0066,Lotion - Model 066,Personal Care,10645.66,Supplier 10
+PROD0067,Mixer - Model 067,Home Appliances,5556.95,Supplier 22
+PROD0068,Speaker - Model 068,Electronics,8776.35,Supplier 24
+PROD0069,Speaker - Model 069,Electronics,4019.68,Supplier 21
+PROD0070,Soap - Model 070,Personal Care,10834.93,Supplier 19
+PROD0071,Iron - Model 071,Home Appliances,7887.27,Supplier 24
+PROD0072,Lotion - Model 072,Personal Care,2259.25,Supplier 22
+PROD0073,Shirt - Model 073,Clothing,8609.93,Supplier 23
+PROD0074,Keyboard - Model 074,Electronics,333.11,Supplier 11
+PROD0075,Iron - Model 075,Home Appliances,6223.75,Supplier 07
+PROD0076,Unknown Product,Home Appliances,13098.62,Supplier 24
+PROD0077,Keyboard - Model 077,Electronics,7804.31,Supplier 18
+PROD0078,Cooking Oil - Model 078,Groceries,7905.88,Supplier 11
+PROD0079,T-Shirt - Model 079,Clothing,13686.26,Supplier 11
+PROD0080,Face Wash - Model 080,Personal Care,10154.24,Supplier 24
+PROD0081,Cooking Oil - Model 081,Groceries,2924.35,Supplier 08
+PROD0082,Coffee - Model 082,Groceries,3411.76,Supplier 10
+PROD0083,Tea - Model 083,Groceries,10369.09,Supplier 16
+PROD0084,Cooking Oil - Model 084,Groceries,5264.61,Supplier 24
+PROD0085,Coffee - Model 085,Groceries,1872.02,Supplier 22
+PROD0086,Lotion - Model 086,Personal Care,13441.62,Supplier 13
+PROD0087,Tea - Model 087,Groceries,4392.27,Supplier 10
+PROD0088,Mouse - Model 088,Electronics,13863.94,Supplier 21
+PROD0089,Cooking Oil - Model 089,Groceries,3249.10,Supplier 18
+PROD0090,Coffee - Model 090,Groceries,2102.23,Supplier 20
+PROD0091,Soap - Model 091,Personal Care,3674.75,Supplier 22
+PROD0092,Soap - Model 092,Personal Care,9587.27,Supplier 02
+PROD0093,Speaker - Model 093,Electronics,4987.89,Supplier 16
+PROD0094,Keyboard - Model 094,Electronics,127.46,Supplier 18
+PROD0095,T-Shirt - Model 095,Clothing,9810.75,Supplier 16
+PROD0096,Iron - Model 096,Home Appliances,11350.87,Supplier 10
+PROD0097,Coffee - Model 097,Groceries,9706.17,Supplier 25
+PROD0098,Keyboard - Model 098,Electronics,8050.53,Supplier 24
+PROD0099,Keyboard - Model 099,Electronics,6297.38,Supplier 06
+PROD0100,Speaker - Model 100,Electronics,11830.01,Supplier 06
+PROD0101,Rice - Model 101,Groceries,188.54,Supplier 19
+PROD0102,Shampoo - Model 102,Personal Care,13930.40,Supplier 11
+PROD0103,Cooking Oil - Model 103,Groceries,14837.04,Supplier 18
+PROD0104,Lotion - Model 104,Personal Care,13344.44,Supplier 05
+PROD0105,Lotion - Model 105,Personal Care,4128.91,Supplier 04
+PROD0106,Tea - Model 106,Groceries,10980.23,Supplier 21
+PROD0107,Tea - Model 107,Groceries,260.56,Supplier 11
+PROD0108,Tea - Model 108,Groceries,2673.65,Supplier 21
+PROD0109,Kettle - Model 109,Home Appliances,7753.45,Supplier 03
+PROD0110,Mixer - Model 110,Home Appliances,2812.48,Supplier 05
+PROD0111,Fan - Model 111,Home Appliances,14040.59,Supplier 01
+PROD0112,Cooking Oil - Model 112,Groceries,3571.04,Supplier 25
+PROD0113,Coffee - Model 113,Groceries,4564.09,Supplier 24
+PROD0114,Shampoo - Model 114,Personal Care,3960.22,Supplier 12
+PROD0115,Shirt - Model 115,Clothing,10033.40,Supplier 15
+PROD0116,Tea - Model 116,Groceries,6110.98,Supplier 17
+PROD0117,Rice - Model 117,Groceries,9598.73,Supplier 10
+PROD0118,Tea - Model 118,Groceries,3325.97,Supplier 05
+PROD0119,Iron - Model 119,Home Appliances,6851.93,Supplier 20
+PROD0120,Cooking Oil - Model 120,Groceries,10544.01,Supplier 16
+PROD0121,Soap - Model 121,Personal Care,11439.80,Supplier 22
+PROD0122,Shampoo - Model 122,Personal Care,7906.32,Supplier 17
+PROD0123,Rice - Model 123,Groceries,13762.81,Supplier 04
+PROD0124,Keyboard - Model 124,Electronics,8611.89,Supplier 05
+PROD0125,Jacket - Model 125,Clothing,12824.57,Supplier 15
+PROD0126,Keyboard - Model 126,Electronics,10767.92,Supplier 16
+PROD0127,Speaker - Model 127,Electronics,12139.95,Supplier 15
+PROD0128,T-Shirt - Model 128,Clothing,6879.14,Supplier 02
+PROD0129,Lotion - Model 129,Personal Care,10107.88,Supplier 10
+PROD0130,Speaker - Model 130,Electronics,3854.14,Supplier 01
+PROD0131,Shirt - Model 131,Clothing,7836.63,Supplier 12
+PROD0132,Headphones - Model 132,Electronics,14022.01,Supplier 03
+PROD0133,Mixer - Model 133,Home Appliances,4342.01,Supplier 06
+PROD0134,T-Shirt - Model 134,Clothing,5648.19,Supplier 13
+PROD0135,Kettle - Model 135,Home Appliances,5665.90,Supplier 22
+PROD0136,Soap - Model 136,Personal Care,9820.33,Supplier 12
+PROD0137,Keyboard - Model 137,Electronics,14893.06,Supplier 13
+PROD0138,Soap - Model 138,Personal Care,10931.48,Supplier 08
+PROD0139,Headphones - Model 139,Electronics,14678.44,Supplier 15
+PROD0140,Lotion - Model 140,Personal Care,8002.41,Supplier 08
+PROD0141,T-Shirt - Model 141,Clothing,5225.09,Supplier 09
+PROD0142,Shirt - Model 142,Clothing,531.65,Supplier 22
+PROD0143,Mixer - Model 143,Home Appliances,3647.96,Supplier 03
+PROD0144,Headphones - Model 144,Electronics,6724.29,Supplier 22
+PROD0145,Keyboard - Model 145,Electronics,11121.09,Supplier 13
+PROD0146,Iron - Model 146,Home Appliances,8119.41,Supplier 25
+PROD0147,Unknown Product,Electronics,7583.24,Supplier 10
+PROD0148,Jacket - Model 148,Clothing,8683.25,Supplier 25
+PROD0149,Tea - Model 149,Groceries,4561.38,Supplier 05
+PROD0150,Soap - Model 150,Personal Care,6232.73,Supplier 09
+PROD0151,Keyboard - Model 151,Electronics,9408.60,Supplier 14
+PROD0152,Lotion - Model 152,Personal Care,750.92,Supplier 12
+PROD0153,Fan - Model 153,Home Appliances,10459.81,Supplier 14
+PROD0154,Jacket - Model 154,Clothing,5678.08,Supplier 25
+PROD0155,Lotion - Model 155,Personal Care,3652.47,Supplier 08
+PROD0156,Tea - Model 156,Groceries,12096.35,Supplier 02
+PROD0157,Lotion - Model 157,Personal Care,14518.40,Supplier 18
+PROD0158,Soap - Model 158,Personal Care,5856.86,Supplier 09
+PROD0159,Jacket - Model 159,Clothing,9718.25,Supplier 15
+PROD0160,Rice - Model 160,Groceries,8057.75,Supplier 07
+PROD0161,Mouse - Model 161,Electronics,5688.66,Supplier 20
+PROD0162,Shampoo - Model 162,Personal Care,13110.63,Supplier 07
+PROD0163,Soap - Model 163,Personal Care,7216.94,Supplier 11
+PROD0164,Rice - Model 164,Groceries,3216.53,Supplier 07
+PROD0165,Speaker - Model 165,Electronics,13720.90,Supplier 23
+PROD0166,Soap - Model 166,Personal Care,5979.65,Supplier 08
+PROD0167,Face Wash - Model 167,Personal Care,11643.93,Supplier 13
+PROD0168,Fan - Model 168,Home Appliances,4660.91,Supplier 12
+PROD0169,Lotion - Model 169,Personal Care,7016.76,Supplier 24
+PROD0170,Fan - Model 170,Home Appliances,13719.24,Supplier 12
+PROD0171,Cooking Oil - Model 171,Groceries,733.45,Supplier 08
+PROD0172,Shirt - Model 172,Clothing,3948.57,Supplier 19
+PROD0173,Lotion - Model 173,Personal Care,4463.12,Supplier 07
+PROD0174,Tea - Model 174,Groceries,5728.60,Supplier 08
+PROD0175,Fan - Model 175,Home Appliances,3897.04,Supplier 16
+PROD0176,Kettle - Model 176,Home Appliances,2565.09,Supplier 12
+PROD0177,Jeans - Model 177,Clothing,10818.69,Supplier 16
+PROD0178,Shirt - Model 178,Clothing,7882.97,Supplier 03
+PROD0179,Headphones - Model 179,Electronics,6215.26,Supplier 21
+PROD0180,Shirt - Model 180,Clothing,10622.18,Supplier 01
+PROD0181,T-Shirt - Model 181,Clothing,5629.35,Supplier 20
+PROD0182,Unknown Product,Personal Care,9906.30,Supplier 01
+PROD0183,Speaker - Model 183,Electronics,227.17,Supplier 17
+PROD0184,Coffee - Model 184,Groceries,306.28,Supplier 23
+PROD0185,Iron - Model 185,Home Appliances,1649.90,Supplier 04
+PROD0186,Soap - Model 186,Personal Care,3652.48,Supplier 20
+PROD0187,Face Wash - Model 187,Personal Care,12237.46,Supplier 09
+PROD0188,Mixer - Model 188,Home Appliances,5627.12,Supplier 13
+PROD0189,Iron - Model 189,Home Appliances,14853.98,Supplier 08
+PROD0190,Rice - Model 190,Groceries,9823.35,Supplier 21
+PROD0191,Unknown Product,Electronics,7804.31,Supplier 13
+PROD0192,Lotion - Model 192,Personal Care,888.92,Supplier 01
+PROD0193,Shirt - Model 193,Clothing,7522.88,Supplier 14
+PROD0194,Rice - Model 194,Groceries,13427.13,Supplier 02
+PROD0195,Jeans - Model 195,Clothing,13524.03,Supplier 23
+PROD0196,Lotion - Model 196,Personal Care,4102.87,Supplier 03
+PROD0197,Rice - Model 197,Groceries,5520.76,Supplier 11
+PROD0198,Keyboard - Model 198,Electronics,7804.31,Supplier 25
+PROD0199,Mixer - Model 199,Home Appliances,4524.19,Supplier 19
+PROD0200,T-Shirt - Model 200,Clothing,10171.67,Supplier 18
