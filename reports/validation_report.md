@@ -1,51 +1,46 @@
-Retail Sales Data Warehouse - Data Quality Validation Report
+Retail Sales Data Warehouse – Validation Report
 
-1. Project Overview
+1. Dataset Validation
 
-Project Name: Retail Sales Data Warehouse
+Validation	Expected Result	Actual Result	Status
+Raw record count	To be verified	Pending	Pending
+Cleaned record count	To be verified	Pending	Pending
+Missing values	Handled	Pending	Pending
+Duplicate records	Identified/removed	Pending	Pending
+Rejected records	Tracked	Pending	Pending
 
-2. Objective
+2. ETL Validation
 
-The objective is to validate the quality, accuracy and consistency of retail sales data throughout the data warehouse process.
+Validation	Actual Result	Status
+Data cleaning	Pending	Pending
+Data transformation	Pending	Pending
+Net sales calculation	Pending	Pending
+Discount calculation	Pending	Pending
+Historical price validation	Pending	Pending
+Transaction-product uniqueness	Pending	Pending
 
-3. Dataset Validation
+3. MySQL Validation
 
-* Total raw records:
-* Total cleaned records:
-* Missing values:
-* Duplicate records:
-* Invalid records:
+* Database creation: Pending
+* Table creation: Pending
+* Primary and foreign key validation: Pending
+* Data loading validation: Pending
+* Record count verification: Pending
 
-4. Data Cleaning Validation
+4. SQL Analytics Validation
 
-* Missing values handling:
-* Duplicate records removal:
-* Invalid records handling:
-* Net sales calculation verification:
+* Sales analysis: Pending
+* Product analysis: Pending
+* Customer analysis: Pending
 
-5. MySQL Validation
+5. Dashboard Validation
 
-* Dimension tables verification:
-* Fact table verification:
-* Primary key validation:
-* Foreign key validation:
-* Total records loaded:
+* KPI verification: Pending
+* Chart validation: Pending
+* Dashboard and SQL result comparison: Pending
 
-6. SQL Analytics Validation
+6. Final Summary
 
-* Total sales:
-* Product-wise sales:
-* Region-wise sales:
-* Monthly sales:
+Overall validation status: Pending
 
-7. Dashboard Validation
-
-* Total sales KPI:
-* Total orders KPI:
-* Product-wise sales:
-* Region-wise sales:
-* Dashboard and SQL result comparison:
-
-8. Final Conclusion
-
-Validation results will be updated after completing the data cleaning, database loading, SQL analytics and dashboard modules.
+Remarks: Actual validation results will be updated as each project module is completed.

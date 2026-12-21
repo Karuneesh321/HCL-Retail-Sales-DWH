@@ -1,64 +1,43 @@
-Retail Sales Data Warehouse Project Documentation
+Dataset and ETL Validation Results
 
-1. Introduction
+1. Dataset Record Counts
 
-The Retail Sales Data Warehouse project focuses on collecting, cleaning, storing and analyzing retail sales data to generate meaningful business insights.
+The project contains four raw datasets. Their actual record counts will be updated after dataset validation.
 
-2. Project Objectives
+Dataset	Raw Records	Cleaned Records	Rejected Records
+Dataset 1	Pending	Pending	Pending
+Dataset 2	Pending	Pending	Pending
+Dataset 3	Pending	Pending	Pending
+Dataset 4	Pending	Pending	Pending
 
-* Collect retail sales data from different datasets.
-* Clean and transform raw data.
-* Design a Star Schema data warehouse.
-* Store data in MySQL.
-* Perform SQL-based sales analysis.
-* Develop an interactive dashboard.
-* Validate data quality and accuracy.
+2. ETL Validation
 
-3. Project Workflow
+The following validations will be performed:
 
-1. Data collection
-2. Data cleaning using Python
-3. Data transformation and net sales calculation
-4. Data warehouse design
-5. MySQL database creation and data loading
-6. SQL analytics
-7. Dashboard development
-8. Testing and validation
+* Check missing and duplicate records.
+* Validate data types and formats.
+* Verify data cleaning and transformations.
+* Validate net sales calculations.
+* Compare raw and cleaned dataset counts.
+* Record rejected records and rejection reasons.
 
-4. Tools and Technologies
+Status: Actual ETL results will be added after the Python ETL module is completed.
 
-* Python
-* Pandas
-* MySQL
-* SQL
-* Git and GitHub
-* Dashboard technology (to be confirmed)
+3. Additional Data Quality Validations
 
-5. Database Design
+* Transaction-product uniqueness: Verify that transaction and product combinations are valid and duplicates are identified.
+* Historical prices: Verify product prices against the applicable historical price records.
+* Discount calculations: Validate discount amounts and final sales values.
+* Rejected records: Track invalid records, rejection counts and reasons.
 
-The project follows a Star Schema approach.
+4. Database Schema
 
-* Fact Table: Stores retail sales transaction details.
-* Dimension Tables: Store descriptive information related to sales.
+The final MySQL database schema, including fact tables, dimension tables, primary keys and foreign keys, will be added after database development is completed.
 
-The exact table names and relationships will be added after database implementation.
+5. Dashboard Details
 
-6. Testing and Validation
+The final dashboard screenshots, KPI definitions and visualisation details will be added after dashboard development is completed.
 
-The testing and validation process includes:
+6. Validation Status
 
-* Raw dataset record count verification.
-* Cleaned dataset validation.
-* Missing value and duplicate checking.
-* Net sales calculation verification.
-* MySQL data loading validation.
-* SQL query result validation.
-* Dashboard KPI verification.
-
-7. Expected Outcome
-
-The project aims to provide accurate retail sales information and useful business insights through data analysis and dashboard visualization.
-
-8. Conclusion
-
-This project demonstrates the complete data warehouse process, from raw data collection to business intelligence reporting, with proper testing and validation.
+Dataset counts, ETL results, database validation and dashboard validation will be updated as each project module is completed.

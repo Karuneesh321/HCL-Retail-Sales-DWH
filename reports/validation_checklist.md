@@ -1,45 +1,36 @@
-Retail Sales Data Warehouse - Validation Checklist
+7. Additional Data Quality Checks
 
-1. Dataset Validation
+* [ ]	Verify transaction-product uniqueness.
+* [ ]	Identify duplicate transaction-product combinations.
+* [ ]	Validate historical product prices.
+* [ ]	Verify discount calculations.
+* [ ]	Check final sales amount after discount.
+* [ ]	Identify rejected records.
+* [ ]	Record rejection reasons.
+* [ ]	Verify rejected record counts.
 
-* [ ]	Verify all four raw datasets.
-* [ ]	Check missing values.
-* [ ]	Check duplicate records.
-* [ ]	Identify invalid records.
+8. ETL Validation
+
 * [ ]	Verify raw dataset record counts.
-
-2. Data Cleaning Validation
-
 * [ ]	Verify cleaned dataset record counts.
-* [ ]	Check missing values are handled.
-* [ ]	Check duplicate records are removed.
+* [ ]	Compare raw and cleaned records.
+* [ ]	Validate missing value handling.
+* [ ]	Validate duplicate removal.
 * [ ]	Verify net sales calculations.
-* [ ]	Compare raw and cleaned datasets.
+* [ ]	Check data transformation results.
+* [ ]	Verify rejected records and reasons.
 
-3. MySQL Validation
+9. Final Database Validation
 
-* [ ]	Verify dimension tables.
-* [ ]	Verify fact table.
+* [ ]	Verify final database schema.
 * [ ]	Check primary and foreign keys.
-* [ ]	Verify loaded record counts.
+* [ ]	Verify fact and dimension table relationships.
+* [ ]	Check MySQL loading results.
 
-4. SQL Analytics Validation
-
-* [ ]	Verify sales analysis queries.
-* [ ]	Check total sales.
-* [ ]	Check product-wise sales.
-* [ ]	Check region-wise sales.
-
-5. Dashboard Validation
+10. Dashboard Validation
 
 * [ ]	Verify total sales KPI.
 * [ ]	Verify total orders KPI.
-* [ ]	Verify product-wise dashboard results.
+* [ ]	Verify product and category analysis.
 * [ ]	Compare dashboard values with SQL results.
-
-6. Documentation
-
-* [ ]	Add project overview.
-* [ ]	Add database schema details.
-* [ ]	Add execution screenshots.
-* [ ]	Prepare final validation report.
+* [ ]	Capture final dashboard screenshots.
