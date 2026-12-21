@@ -1,0 +1,286 @@
+dataset,row_index,csv_line_number,validation_rule,severity
+customers,1000,1002,Exact duplicate customer rows,HIGH
+customers,1001,1003,Exact duplicate customer rows,HIGH
+customers,1002,1004,Exact duplicate customer rows,HIGH
+customers,1003,1005,Exact duplicate customer rows,HIGH
+customers,1004,1006,Exact duplicate customer rows,HIGH
+customers,1005,1007,Exact duplicate customer rows,HIGH
+customers,1006,1008,Exact duplicate customer rows,HIGH
+customers,1007,1009,Exact duplicate customer rows,HIGH
+customers,1008,1010,Exact duplicate customer rows,HIGH
+customers,1009,1011,Exact duplicate customer rows,HIGH
+customers,1010,1012,Exact duplicate customer rows,HIGH
+customers,1011,1013,Exact duplicate customer rows,HIGH
+customers,1012,1014,Exact duplicate customer rows,HIGH
+customers,1013,1015,Exact duplicate customer rows,HIGH
+customers,1014,1016,Exact duplicate customer rows,HIGH
+customers,1015,1017,Exact duplicate customer rows,HIGH
+customers,1016,1018,Exact duplicate customer rows,HIGH
+customers,1017,1019,Exact duplicate customer rows,HIGH
+customers,1018,1020,Exact duplicate customer rows,HIGH
+customers,1019,1021,Exact duplicate customer rows,HIGH
+customers,1000,1002,Duplicate customer IDs,HIGH
+customers,1001,1003,Duplicate customer IDs,HIGH
+customers,1002,1004,Duplicate customer IDs,HIGH
+customers,1003,1005,Duplicate customer IDs,HIGH
+customers,1004,1006,Duplicate customer IDs,HIGH
+customers,1005,1007,Duplicate customer IDs,HIGH
+customers,1006,1008,Duplicate customer IDs,HIGH
+customers,1007,1009,Duplicate customer IDs,HIGH
+customers,1008,1010,Duplicate customer IDs,HIGH
+customers,1009,1011,Duplicate customer IDs,HIGH
+customers,1010,1012,Duplicate customer IDs,HIGH
+customers,1011,1013,Duplicate customer IDs,HIGH
+customers,1012,1014,Duplicate customer IDs,HIGH
+customers,1013,1015,Duplicate customer IDs,HIGH
+customers,1014,1016,Duplicate customer IDs,HIGH
+customers,1015,1017,Duplicate customer IDs,HIGH
+customers,1016,1018,Duplicate customer IDs,HIGH
+customers,1017,1019,Duplicate customer IDs,HIGH
+customers,1018,1020,Duplicate customer IDs,HIGH
+customers,1019,1021,Duplicate customer IDs,HIGH
+customers,155,157,Missing customer name,MEDIUM
+customers,249,251,Missing customer name,MEDIUM
+customers,580,582,Missing customer name,MEDIUM
+customers,674,676,Missing customer name,MEDIUM
+customers,692,694,Missing customer name,MEDIUM
+customers,752,754,Missing customer name,MEDIUM
+customers,819,821,Missing customer name,MEDIUM
+customers,837,839,Missing customer name,MEDIUM
+customers,964,966,Missing customer name,MEDIUM
+customers,973,975,Missing customer name,MEDIUM
+customers,17,19,Invalid or missing email,MEDIUM
+customers,49,51,Invalid or missing email,MEDIUM
+customers,97,99,Invalid or missing email,MEDIUM
+customers,100,102,Invalid or missing email,MEDIUM
+customers,162,164,Invalid or missing email,MEDIUM
+customers,216,218,Invalid or missing email,MEDIUM
+customers,244,246,Invalid or missing email,MEDIUM
+customers,371,373,Invalid or missing email,MEDIUM
+customers,392,394,Invalid or missing email,MEDIUM
+customers,589,591,Invalid or missing email,MEDIUM
+customers,620,622,Invalid or missing email,MEDIUM
+customers,662,664,Invalid or missing email,MEDIUM
+customers,820,822,Invalid or missing email,MEDIUM
+customers,879,881,Invalid or missing email,MEDIUM
+customers,952,954,Invalid or missing email,MEDIUM
+customers,130,132,Non-standard City formatting,MEDIUM
+customers,137,139,Non-standard City formatting,MEDIUM
+customers,225,227,Non-standard City formatting,MEDIUM
+customers,325,327,Non-standard City formatting,MEDIUM
+customers,369,371,Non-standard City formatting,MEDIUM
+customers,400,402,Non-standard City formatting,MEDIUM
+customers,438,440,Non-standard City formatting,MEDIUM
+customers,565,567,Non-standard City formatting,MEDIUM
+customers,596,598,Non-standard City formatting,MEDIUM
+customers,892,894,Non-standard City formatting,MEDIUM
+customers,113,115,Non-standard State formatting,MEDIUM
+customers,122,124,Non-standard State formatting,MEDIUM
+customers,172,174,Non-standard State formatting,MEDIUM
+customers,501,503,Non-standard State formatting,MEDIUM
+customers,622,624,Non-standard State formatting,MEDIUM
+customers,711,713,Non-standard State formatting,MEDIUM
+customers,764,766,Non-standard State formatting,MEDIUM
+customers,804,806,Non-standard State formatting,MEDIUM
+customers,883,885,Non-standard State formatting,MEDIUM
+customers,933,935,Non-standard State formatting,MEDIUM
+products,27,29,Missing product name,MEDIUM
+products,75,77,Missing product name,MEDIUM
+products,146,148,Missing product name,MEDIUM
+products,181,183,Missing product name,MEDIUM
+products,190,192,Missing product name,MEDIUM
+products,35,37,Invalid product master price,HIGH
+products,130,132,Invalid product master price,HIGH
+products,190,192,Invalid product master price,HIGH
+products,196,198,Invalid product master price,HIGH
+products,197,199,Invalid product master price,HIGH
+sales,10000,10002,Exact duplicate sales rows,HIGH
+sales,10001,10003,Exact duplicate sales rows,HIGH
+sales,10002,10004,Exact duplicate sales rows,HIGH
+sales,10003,10005,Exact duplicate sales rows,HIGH
+sales,10004,10006,Exact duplicate sales rows,HIGH
+sales,10005,10007,Exact duplicate sales rows,HIGH
+sales,10006,10008,Exact duplicate sales rows,HIGH
+sales,10007,10009,Exact duplicate sales rows,HIGH
+sales,10008,10010,Exact duplicate sales rows,HIGH
+sales,10009,10011,Exact duplicate sales rows,HIGH
+sales,10010,10012,Exact duplicate sales rows,HIGH
+sales,10011,10013,Exact duplicate sales rows,HIGH
+sales,10012,10014,Exact duplicate sales rows,HIGH
+sales,10013,10015,Exact duplicate sales rows,HIGH
+sales,10014,10016,Exact duplicate sales rows,HIGH
+sales,10015,10017,Exact duplicate sales rows,HIGH
+sales,10016,10018,Exact duplicate sales rows,HIGH
+sales,10017,10019,Exact duplicate sales rows,HIGH
+sales,10018,10020,Exact duplicate sales rows,HIGH
+sales,10019,10021,Exact duplicate sales rows,HIGH
+sales,10020,10022,Exact duplicate sales rows,HIGH
+sales,10021,10023,Exact duplicate sales rows,HIGH
+sales,10022,10024,Exact duplicate sales rows,HIGH
+sales,10023,10025,Exact duplicate sales rows,HIGH
+sales,10024,10026,Exact duplicate sales rows,HIGH
+sales,10025,10027,Exact duplicate sales rows,HIGH
+sales,10026,10028,Exact duplicate sales rows,HIGH
+sales,10027,10029,Exact duplicate sales rows,HIGH
+sales,10028,10030,Exact duplicate sales rows,HIGH
+sales,10029,10031,Exact duplicate sales rows,HIGH
+sales,10000,10002,Duplicate transaction-product business key,HIGH
+sales,10001,10003,Duplicate transaction-product business key,HIGH
+sales,10002,10004,Duplicate transaction-product business key,HIGH
+sales,10003,10005,Duplicate transaction-product business key,HIGH
+sales,10004,10006,Duplicate transaction-product business key,HIGH
+sales,10005,10007,Duplicate transaction-product business key,HIGH
+sales,10006,10008,Duplicate transaction-product business key,HIGH
+sales,10007,10009,Duplicate transaction-product business key,HIGH
+sales,10008,10010,Duplicate transaction-product business key,HIGH
+sales,10009,10011,Duplicate transaction-product business key,HIGH
+sales,10010,10012,Duplicate transaction-product business key,HIGH
+sales,10011,10013,Duplicate transaction-product business key,HIGH
+sales,10012,10014,Duplicate transaction-product business key,HIGH
+sales,10013,10015,Duplicate transaction-product business key,HIGH
+sales,10014,10016,Duplicate transaction-product business key,HIGH
+sales,10015,10017,Duplicate transaction-product business key,HIGH
+sales,10016,10018,Duplicate transaction-product business key,HIGH
+sales,10017,10019,Duplicate transaction-product business key,HIGH
+sales,10018,10020,Duplicate transaction-product business key,HIGH
+sales,10019,10021,Duplicate transaction-product business key,HIGH
+sales,10020,10022,Duplicate transaction-product business key,HIGH
+sales,10021,10023,Duplicate transaction-product business key,HIGH
+sales,10022,10024,Duplicate transaction-product business key,HIGH
+sales,10023,10025,Duplicate transaction-product business key,HIGH
+sales,10024,10026,Duplicate transaction-product business key,HIGH
+sales,10025,10027,Duplicate transaction-product business key,HIGH
+sales,10026,10028,Duplicate transaction-product business key,HIGH
+sales,10027,10029,Duplicate transaction-product business key,HIGH
+sales,10028,10030,Duplicate transaction-product business key,HIGH
+sales,10029,10031,Duplicate transaction-product business key,HIGH
+sales,121,123,Missing transaction ID,HIGH
+sales,2234,2236,Missing transaction ID,HIGH
+sales,4546,4548,Missing transaction ID,HIGH
+sales,4589,4591,Missing transaction ID,HIGH
+sales,5609,5611,Missing transaction ID,HIGH
+sales,5688,5690,Missing transaction ID,HIGH
+sales,7812,7814,Missing transaction ID,HIGH
+sales,7948,7950,Missing transaction ID,HIGH
+sales,8543,8545,Missing transaction ID,HIGH
+sales,8871,8873,Missing transaction ID,HIGH
+sales,42,44,Invalid quantity,HIGH
+sales,435,437,Invalid quantity,HIGH
+sales,1462,1464,Invalid quantity,HIGH
+sales,1846,1848,Invalid quantity,HIGH
+sales,1899,1901,Invalid quantity,HIGH
+sales,2784,2786,Invalid quantity,HIGH
+sales,2837,2839,Invalid quantity,HIGH
+sales,3470,3472,Invalid quantity,HIGH
+sales,3471,3473,Invalid quantity,HIGH
+sales,3915,3917,Invalid quantity,HIGH
+sales,4395,4397,Invalid quantity,HIGH
+sales,5964,5966,Invalid quantity,HIGH
+sales,6790,6792,Invalid quantity,HIGH
+sales,7005,7007,Invalid quantity,HIGH
+sales,7375,7377,Invalid quantity,HIGH
+sales,8086,8088,Invalid quantity,HIGH
+sales,8091,8093,Invalid quantity,HIGH
+sales,8394,8396,Invalid quantity,HIGH
+sales,8716,8718,Invalid quantity,HIGH
+sales,9347,9349,Invalid quantity,HIGH
+sales,128,130,Invalid transaction unit price,HIGH
+sales,1398,1400,Invalid transaction unit price,HIGH
+sales,1554,1556,Invalid transaction unit price,HIGH
+sales,2004,2006,Invalid transaction unit price,HIGH
+sales,2013,2015,Invalid transaction unit price,HIGH
+sales,2304,2306,Invalid transaction unit price,HIGH
+sales,2446,2448,Invalid transaction unit price,HIGH
+sales,3379,3381,Invalid transaction unit price,HIGH
+sales,3433,3435,Invalid transaction unit price,HIGH
+sales,3742,3744,Invalid transaction unit price,HIGH
+sales,3885,3887,Invalid transaction unit price,HIGH
+sales,4078,4080,Invalid transaction unit price,HIGH
+sales,5345,5347,Invalid transaction unit price,HIGH
+sales,5920,5922,Invalid transaction unit price,HIGH
+sales,6553,6555,Invalid transaction unit price,HIGH
+sales,7155,7157,Invalid transaction unit price,HIGH
+sales,7738,7740,Invalid transaction unit price,HIGH
+sales,8051,8053,Invalid transaction unit price,HIGH
+sales,9256,9258,Invalid transaction unit price,HIGH
+sales,9389,9391,Invalid transaction unit price,HIGH
+sales,1348,1350,Missing or negative discount,HIGH
+sales,2249,2251,Missing or negative discount,HIGH
+sales,2745,2747,Missing or negative discount,HIGH
+sales,4050,4052,Missing or negative discount,HIGH
+sales,5097,5099,Missing or negative discount,HIGH
+sales,5770,5772,Missing or negative discount,HIGH
+sales,6116,6118,Missing or negative discount,HIGH
+sales,7074,7076,Missing or negative discount,HIGH
+sales,7543,7545,Missing or negative discount,HIGH
+sales,8903,8905,Missing or negative discount,HIGH
+sales,360,362,Discount exceeds gross sales,HIGH
+sales,459,461,Discount exceeds gross sales,HIGH
+sales,1696,1698,Discount exceeds gross sales,HIGH
+sales,4156,4158,Discount exceeds gross sales,HIGH
+sales,4365,4367,Discount exceeds gross sales,HIGH
+sales,4467,4469,Discount exceeds gross sales,HIGH
+sales,5800,5802,Discount exceeds gross sales,HIGH
+sales,7312,7314,Discount exceeds gross sales,HIGH
+sales,8133,8135,Discount exceeds gross sales,HIGH
+sales,9412,9414,Discount exceeds gross sales,HIGH
+sales,1287,1289,Invalid or missing transaction date,HIGH
+sales,1704,1706,Invalid or missing transaction date,HIGH
+sales,2597,2599,Invalid or missing transaction date,HIGH
+sales,3519,3521,Invalid or missing transaction date,HIGH
+sales,4118,4120,Invalid or missing transaction date,HIGH
+sales,4810,4812,Invalid or missing transaction date,HIGH
+sales,5577,5579,Invalid or missing transaction date,HIGH
+sales,6434,6436,Invalid or missing transaction date,HIGH
+sales,8395,8397,Invalid or missing transaction date,HIGH
+sales,9112,9114,Invalid or missing transaction date,HIGH
+sales,1479,1481,Invalid or missing payment mode,MEDIUM
+sales,3519,3521,Invalid or missing payment mode,MEDIUM
+sales,4229,4231,Invalid or missing payment mode,MEDIUM
+sales,4404,4406,Invalid or missing payment mode,MEDIUM
+sales,4474,4476,Invalid or missing payment mode,MEDIUM
+sales,4637,4639,Invalid or missing payment mode,MEDIUM
+sales,5114,5116,Invalid or missing payment mode,MEDIUM
+sales,6951,6953,Invalid or missing payment mode,MEDIUM
+sales,7254,7256,Invalid or missing payment mode,MEDIUM
+sales,7628,7630,Invalid or missing payment mode,MEDIUM
+sales,1270,1272,Missing or unknown customer_id,HIGH
+sales,1475,1477,Missing or unknown customer_id,HIGH
+sales,2106,2108,Missing or unknown customer_id,HIGH
+sales,2716,2718,Missing or unknown customer_id,HIGH
+sales,2837,2839,Missing or unknown customer_id,HIGH
+sales,4676,4678,Missing or unknown customer_id,HIGH
+sales,4755,4757,Missing or unknown customer_id,HIGH
+sales,6326,6328,Missing or unknown customer_id,HIGH
+sales,7030,7032,Missing or unknown customer_id,HIGH
+sales,8713,8715,Missing or unknown customer_id,HIGH
+sales,8784,8786,Missing or unknown customer_id,HIGH
+sales,8818,8820,Missing or unknown customer_id,HIGH
+sales,8968,8970,Missing or unknown customer_id,HIGH
+sales,9021,9023,Missing or unknown customer_id,HIGH
+sales,9992,9994,Missing or unknown customer_id,HIGH
+sales,64,66,Missing or unknown product_id,HIGH
+sales,1585,1587,Missing or unknown product_id,HIGH
+sales,2132,2134,Missing or unknown product_id,HIGH
+sales,2638,2640,Missing or unknown product_id,HIGH
+sales,3188,3190,Missing or unknown product_id,HIGH
+sales,3472,3474,Missing or unknown product_id,HIGH
+sales,3779,3781,Missing or unknown product_id,HIGH
+sales,4666,4668,Missing or unknown product_id,HIGH
+sales,6150,6152,Missing or unknown product_id,HIGH
+sales,6556,6558,Missing or unknown product_id,HIGH
+sales,7067,7069,Missing or unknown product_id,HIGH
+sales,7195,7197,Missing or unknown product_id,HIGH
+sales,7998,8000,Missing or unknown product_id,HIGH
+sales,8571,8573,Missing or unknown product_id,HIGH
+sales,9795,9797,Missing or unknown product_id,HIGH
+sales,2263,2265,Missing or unknown store_id,HIGH
+sales,2278,2280,Missing or unknown store_id,HIGH
+sales,2318,2320,Missing or unknown store_id,HIGH
+sales,2600,2602,Missing or unknown store_id,HIGH
+sales,2660,2662,Missing or unknown store_id,HIGH
+sales,3276,3278,Missing or unknown store_id,HIGH
+sales,3566,3568,Missing or unknown store_id,HIGH
+sales,4132,4134,Missing or unknown store_id,HIGH
+sales,7090,7092,Missing or unknown store_id,HIGH
+sales,7421,7423,Missing or unknown store_id,HIGH
