@@ -1,0 +1,8 @@
+metric,run_1,run_2,status
+sales_records,9872.0,9872.0,PASS
+unique_transactions,3964.0,3964.0,PASS
+total_quantity,54551.0,54551.0,PASS
+gross_sales,419532288.88,419532288.88,PASS
+total_discount,41808567.58,41808567.58,PASS
+net_sales,377723721.3,377723721.3,PASS
+duplicate_business_keys,0.0,0.0,PASS
